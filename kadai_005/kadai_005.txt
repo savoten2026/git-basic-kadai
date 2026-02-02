@@ -1,0 +1,37 @@
+PS Y:\02.git2github\01.repository> mkdir ./git_challenge
+
+    Directory: Y:\02.git2github\01.repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          2026/02/02    12:52                git_challenge
+
+PS Y:\02.git2github\01.repository> cd ./git_challenge
+PS Y:\02.git2github\01.repository\git_challenge> pwd
+
+Path
+----
+Y:\02.git2github\01.repository\git_challenge
+
+PS Y:\02.git2github\01.repository\git_challenge> git init
+Initialized empty Git repository in Y:/02.git2github/01.repository/git_challenge/.git/
+PS Y:\02.git2github\01.repository\git_challenge> git add ./hello_world.txt
+PS Y:\02.git2github\01.repository\git_challenge> git commit -m "hello_world.txt‚ð’Ç‰Á"
+[main (root-commit) 80c7f8d] hello_world.txt‚ð’Ç‰Á
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS Y:\02.git2github\01.repository\git_challenge> git status
+On branch main
+nothing to commit, working tree clean
+PS Y:\02.git2github\01.repository\git_challenge> git add ./hello_world.txt
+PS Y:\02.git2github\01.repository\git_challenge> git commit -m "“ú–{Œê–ó‚ð’Ç‰Á"
+[main 7d2aefc] “ú–{Œê–ó‚ð’Ç‰Á
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS Y:\02.git2github\01.repository\git_challenge> git status
+On branch main
+nothing to commit, working tree clean
+PS Y:\02.git2github\01.repository\git_challenge> git diff --staged
+PS Y:\02.git2github\01.repository\git_challenge> git log --oneline
+7d2aefc (HEAD -> main) “ú–{Œê–ó‚ð’Ç‰Á
+80c7f8d hello_world.txt‚ð’Ç‰Á
+PS Y:\02.git2github\01.repository\git_challenge> 
